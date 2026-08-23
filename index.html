@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tab Triage</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <h1>🗂️ Tab Triage</h1>
+    <p class="tagline">Dump it. Let it sort itself.</p>
+  </header>
+
+  <section class="capture">
+    <textarea id="input" placeholder="Paste a link, type a thought, dump whatever's in your head... (Enter to drop it, Shift+Enter for a new line)" rows="3"></textarea>
+    <div class="capture-actions">
+      <button id="dropBtn" class="btn primary">Drop it →</button>
+      <button id="clearHeadBtn" class="btn ghost">🧹 Clear my head (split lines)</button>
+    </div>
+  </section>
+
+  <section class="stats" id="stats"></section>
+
+  <main class="board">
+    <div class="column" data-category="todo">
+      <h2><span class="dot todo"></span> Todo <span class="count" id="count-todo">0</span></h2>
+      <div class="cards" id="cards-todo"></div>
+    </div>
+    <div class="column" data-category="read">
+      <h2><span class="dot read"></span> Read Later <span class="count" id="count-read">0</span></h2>
+      <div class="cards" id="cards-read"></div>
+    </div>
+    <div class="column" data-category="idea">
+      <h2><span class="dot idea"></span> Idea <span class="count" id="count-idea">0</span></h2>
+      <div class="cards" id="cards-idea"></div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
